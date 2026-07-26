@@ -1,0 +1,126 @@
+/* CSS Variables for Maize Vision Theme - Agricultural AI */
+
+:root {
+  /* Professional Light Mode - Green Agriculture + Cyan Technology Theme */
+  --color-bg: #f8fdf9;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f1f9f3;
+  --color-text-primary: #1a3a1f;
+  --color-text-secondary: #2d5234;
+  --color-text-muted: #5a7a5f;
+  --color-border: #d4e6d7;
+  --color-border-light: #e5f2e7;
+  
+  /* Primary Green (from logo's left leaf - Agriculture) */
+  --color-primary: #52a86f;
+  --color-primary-hover: #469960;
+  --color-primary-light: #6bc085;
+  --color-primary-bg: #e8f5ed;
+  --color-primary-border: #b8dfc4;
+  
+  /* Accent Cyan (from logo's right tech grid - AI/Technology) */
+  --color-accent: #17a2b8;
+  --color-accent-hover: #138496;
+  --color-accent-light: #29bcd4;
+  --color-accent-bg: #e1f5f8;
+  --color-accent-border: #a8dfe6;
+  
+  /* Status Colors */
+  --color-success: #52a86f;
+  --color-success-bg: #e8f5ed;
+  --color-warning: #ff9800;
+  --color-danger: #dc3545;
+  --color-danger-bg: #ffe5e8;
+  --color-info: #17a2b8;
+  
+  /* Severity Colors */
+  --color-mild: #52a86f;
+  --color-moderate: #ff9800;
+  --color-severe: #dc3545;
+}
+
+.dark {
+  /* Professional Dark Mode - Green Agriculture + Cyan Technology Theme */
+  --color-bg: #121c16;
+  --color-surface: #1a2620;
+  --color-surface-secondary: #223029;
+  --color-text-primary: #d4e6d7;
+  --color-text-secondary: #a8c4b0;
+  --color-text-muted: #7a9582;
+  --color-border: #2d3e34;
+  --color-border-light: #26342b;
+  
+  /* Primary Green for Dark Mode - Muted & Comfortable */
+  --color-primary: #5fa87a;
+  --color-primary-hover: #70b88a;
+  --color-primary-light: #82c99b;
+  --color-primary-bg: #1e2f24;
+  --color-primary-border: #354d3d;
+  
+  /* Accent Cyan for Dark Mode - Softer Blue-Cyan */
+  --color-accent: #4a9fb0;
+  --color-accent-hover: #5cb3c4;
+  --color-accent-light: #6ec8d8;
+  --color-accent-bg: #1b2a2e;
+  --color-accent-border: #2d4549;
+  
+  /* Status Colors - Dark Mode - Balanced & Readable */
+  --color-success: #5fa87a;
+  --color-success-bg: #1e2f24;
+  --color-warning: #e9a654;
+  --color-danger: #d87079;
+  --color-danger-bg: #2b1e20;
+  --color-info: #4a9fb0;
+  
+  /* Severity Colors - Dark Mode */
+  --color-mild: #6bc085;
+  --color-moderate: #ffb74d;
+  --color-severe: #ef5350;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth transitions for theme switching */
+* {
+  transition-property: color, background-color, border-color, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+/* Reset margins for better control */
+body, h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
